@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Projet fastfood": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
